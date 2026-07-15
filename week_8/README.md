@@ -11,3 +11,7 @@ How to Use
 2. Execute the application via the terminal:
    ```bash
    python main.py
+
+## Application Demonstration
+
+![Application Demonstration](Gif.gif)
